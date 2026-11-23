@@ -2,18 +2,23 @@
   "nodes": {
     "active-accounting": {
       "inputs": {
+        "alpinejs-src": "alpinejs-src",
+        "daisyui-src": "daisyui-src",
         "flake-compat": "flake-compat",
         "flake-parts": "flake-parts",
         "hs-webview": "hs-webview",
+        "htmx-src": "htmx-src",
+        "iconoir-src": "iconoir-src",
         "nixpkgs": "nixpkgs_2",
-        "rapid": "rapid"
+        "rapid": "rapid",
+        "tailwindcss-browser-src": "tailwindcss-browser-src"
       },
       "locked": {
-        "lastModified": 1794901836,
-        "narHash": "sha256-g8jnn5LSLm9KcFZMSBsSW79IDiUYxvByvoxCa3UO6Mw=",
+        "lastModified": 1795425579,
+        "narHash": "sha256-u7Rfr2kPXVhLxC1nrnpr+1l/WJ75HIZgRoxyWhjyHF4=",
         "ref": "refs/heads/main",
-        "rev": "005d10ac0426ef895f89085f63e3a79ae3c30af7",
-        "revCount": 858,
+        "rev": "9908d9b67b2001f95adcd1eb6a95726386b02aae",
+        "revCount": 875,
         "type": "git",
         "url": "ssh://git@gitlab.active-group.de/ag/active-accounting.git"
       },
@@ -63,6 +68,18 @@
       "original": {
         "type": "git",
         "url": "ssh://git@gitlab.active-group.de/ag/active-timetracking.git"
+      }
+    },
+    "alpinejs-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-1cOLlum4JOgeyiwNEhMknc1FgZHEpARmyu+sFA5YIIA=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"
       }
     },
     "cl-nix-lite": {
@@ -156,6 +173,18 @@
         "owner": "jlesquembre",
         "repo": "clj-nix",
         "type": "github"
+      }
+    },
+    "daisyui-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-hxPJ004elGIVmuHgAD2OvBBNN/yXwum69Pbj3nL+0ME=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/daisyui@5.8.1"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/daisyui@5.8.1"
       }
     },
     "devshell": {
@@ -612,6 +641,30 @@
         "owner": "micharied",
         "repo": "hs-webview",
         "type": "github"
+      }
+    },
+    "htmx-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-4VAuqIs8c0JpRk135LoS89xBZYflGBpiDi8fZ0lQtzw=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/htmx.org@4.0.1/dist/htmx.min.js"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/htmx.org@4.0.1/dist/htmx.min.js"
+      }
+    },
+    "iconoir-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-06mCT++hst03S6YOB17eZaWD8HHPq6nAIsIGX+qWndc=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@v7.12.2/css/iconoir.css"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@v7.12.2/css/iconoir.css"
       }
     },
     "kaan-sein-tool": {
@@ -1252,6 +1305,18 @@
         "owner": "nix-systems",
         "repo": "default-darwin",
         "type": "github"
+      }
+    },
+    "tailwindcss-browser-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-CIQy1HS5xl/mLT8x6GwHTVqdBN3K7pVnKDieO9CfI0A=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"
       }
     },
     "treefmt-nix": {
