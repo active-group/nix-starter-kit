@@ -14,11 +14,11 @@
         "tailwindcss-browser-src": "tailwindcss-browser-src"
       },
       "locked": {
-        "lastModified": 1795425579,
-        "narHash": "sha256-u7Rfr2kPXVhLxC1nrnpr+1l/WJ75HIZgRoxyWhjyHF4=",
+        "lastModified": 1795535264,
+        "narHash": "sha256-446elELhgVUhy6Tm+3vPCDlovx3bzc66ipxgJPU+ClU=",
         "ref": "refs/heads/main",
-        "rev": "9908d9b67b2001f95adcd1eb6a95726386b02aae",
-        "revCount": 875,
+        "rev": "335aa0ae470aba42d6d26b81ea3658f4466b33b2",
+        "revCount": 881,
         "type": "git",
         "url": "ssh://git@gitlab.active-group.de/ag/active-accounting.git"
       },
