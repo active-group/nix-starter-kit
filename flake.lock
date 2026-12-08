@@ -6,6 +6,7 @@
         "daisyui-src": "daisyui-src",
         "flake-compat": "flake-compat",
         "flake-parts": "flake-parts",
+        "form-json-src": "form-json-src",
         "hs-webview": "hs-webview",
         "htmx-src": "htmx-src",
         "iconoir-src": "iconoir-src",
@@ -14,11 +15,11 @@
         "tailwindcss-browser-src": "tailwindcss-browser-src"
       },
       "locked": {
-        "lastModified": 1796034940,
-        "narHash": "sha256-+XkYJ4DVtVG+f453C7+5o8QEg8g/O3G/OBQBAgjPlBY=",
+        "lastModified": 1796715401,
+        "narHash": "sha256-zovqHyhuXW89CjtlqJlKOJ3GScqiUt5LQUjo1btOKNs=",
         "ref": "refs/heads/main",
-        "rev": "3faa2257bb4e6c9afe9069c51b4cce781a5faca8",
-        "revCount": 896,
+        "rev": "bb2ae96bae4d898b193e4f51d345eb7e8a2f6e5c",
+        "revCount": 906,
         "type": "git",
         "url": "ssh://git@gitlab.active-group.de/ag/active-accounting.git"
       },
@@ -574,6 +575,18 @@
       "original": {
         "id": "flake-utils",
         "type": "indirect"
+      }
+    },
+    "form-json-src": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-SdVVEyXS8T9GWcq3JQP2xE+3TZiCbg/Lp0P1D8CXANw=",
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/gh/xehrad/form-json@v1.1.0/form-json-v4.js"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://cdn.jsdelivr.net/gh/xehrad/form-json@v1.1.0/form-json-v4.js"
       }
     },
     "home-manager": {
