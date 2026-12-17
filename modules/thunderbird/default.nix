@@ -203,8 +203,12 @@ in
             Active Group GmbH
             Hechinger Straße 12/1
             72072 Tübingen
+
+            Sitz der Gesellschaft: Tübingen
             Registergericht: Amtsgericht Stuttgart, HRB 224404
-            Geschäftsführer: Dr. Michael Sperber'';
+            Geschäftsführer: Dr. Michael Sperber
+            Aufsichtsratsvorsitzender: Helmut Dobretzberger
+          '';
         };
         imap = {
           host = "mail.active-group.de";
